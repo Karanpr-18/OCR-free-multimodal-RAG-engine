@@ -1,6 +1,5 @@
 {
   "version": 2,
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/webapp/$1" }
-  ]
+  "framework": null,
+  "outputDirectory": "webapp"
 }
